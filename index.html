@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Foodies is an AI-powered food subscription that will make you eat healthy again, 365 days per year. It's tailored to your personal tastes and nutritional needs.">
+    <title>Foodies &mdash; Never cook again!</title>
+    <!-- GOOGLE FONT LINK -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="apple-touch-icon" href="/Foodies-landing-page-HTML-CSS-only/Assets/Foodies Logo.svg">
+    <!-- FONT AWESOME ICONS LINK -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- FAVICON LINK -->
+    <link
+      rel="shortcut icon"
+      href="/Foodies-landing-page-HTML-CSS-only/Assets/favicon-450.svg"
+      type="image/x-icon"
+    />
+    <!-- IPHONE DEVICE ICON -->
+    <link rel="apple-touch-icon" href="/Foodies-landing-page-HTML-CSS-only/Assets/favicon-192.svg">
+    <!-- ANDROID DEVICE ICON -->
+    <link rel="manifest" href="/Foodies-landing-page-HTML-CSS-only/manifest.webmanifest">
+    <!-- STYLESHEET LINK -->
+    <link
+      rel="stylesheet"
+      href="/Foodies-landing-page-HTML-CSS-only/css/style.css"
+    />
+    <link
+      rel="stylesheet"
+      href="/Foodies-landing-page-HTML-CSS-only/css/general.css"
+    />
+    <link
+      rel="stylesheet"
+      href="/Foodies-landing-page-HTML-CSS-only/css/queries.css"
+    />
+
+    <script defer src="/Foodies-landing-page-HTML-CSS-only/js/script.js" async></script>
+  </head>
+  <body>
+    <!-- HEADER SECTION -->
+    <header class="header">
+      <!-- LOGO -->
+      <a href="#">
+        <img
+          src="/Foodies-landing-page-HTML-CSS-only/Assets/Foodies Logo.svg"
+          alt="Foodies Logo"
+          class="logo"
+        />
+      </a>
+      <!-- NAVIGATION -->
+      <nav class="main-nav">
+        <ul class="main-nav-list">
+          <li><a href="#how" class="main-nav-link" >How it works</a></li>
+          <li><a href="#meals" class="main-nav-link">Meals</a></li>
+          <li>
+            <a href="#testimonials" class="main-nav-link">Testimonials</a>
+          </li>
+          <li><a href="#pricing" class="main-nav-link">Pricing</a></li>
+          <li><a href="#cta" class="main-nav-link nav-cta">Try for free</a></li>
+        </ul>
+      </nav>
+
+      <button class="btn-mobile-nav">
+        <i class="fas fa-bars mobile-nav-icon" name="menu-outline"></i>
+        <i class="fas fa-times mobile-nav-icon" name="close-outline"></i>
+      </button>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+      <!-- HERO SECTION -->
+      <section class="section-hero">
+        <div class="hero">
+          <div class="hero-text-box">
+            <h1 class="heading-primary">
+              A healthy meal delivered to your door, every single day
+            </h1>
+            <p class="hero-description">
+              The smart 365-days-per-year food subscription that will make you
+              eat healthy again. Tailored toy your personal tastes and
+              nutritional needs.
+            </p>
+            <a href="#cta" class="btn btn-full margin-right-sm"
+              >Start eating well</a
+            >
+            <a href="#how" class="btn btn-outline">Learn more &darr;</a>
+
+            <div class="delivered-meals">
+              <div class="delivered-imgs">
+                <img
+                  src="/Foodies-landing-page-HTML-CSS-only/Assets/customers/customer-1.jpg"
+                  alt=""
+                />
+                <img
+                  src="/Foodies-landing-page-HTML-CSS-only/Assets/customers/customer-2.jpg"
+                  alt=""
+                />
+                <img
+                  src="/Foodies-landing-page-HTML-CSS-only/Assets/customers/customer-3.jpg"
+                  alt=""
+                />
+                <img
+                  src="/Foodies-landing-page-HTML-CSS-only/Assets/customers/customer-4.jpg"
+                  alt=""
+                />
+                <img
+                  src="/Foodies-landing-page-HTML-CSS-only/Assets/customers/customer-5.jpg"
+                  alt=""
+                />
+                <img
+                  src="/Foodies-landing-page-HTML-CSS-only/Assets/customers/customer-6.jpg"
+                  alt=""
+                />
+              </div>
+              <p class="delivered-text">
+                <span>350,000+</span> meals delivered last year!
+              </p>
+            </div>
+          </div>
+
+          <div class="hero-img-box">
+            <picture>
+              <source
+                srcset="/Foodies-landing-page-HTML-CSS-only/Assets/Hero.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="
+                  /Foodies-landing-page-HTML-CSS-only/Assets/Hero-mini.png
+                "
+                type="image/png"
+              />
+              <img
+                src="/Foodies-landing-page-HTML-CSS-only/Assets/Hero-mini.png"
+                alt="man enjoying food, A plate of sushi, a table of dishes"
+                class="hero-img"
+              />
+            </picture>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURE IN SECTION -->
+      <section class="section-featured">
+        <div class="container">
+          <h2 class="heading-featured-in">As featured in</h2>
+          <div class="logos">
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/logos/techcrunch.png"
+              alt="Techcrunch logo"
+            />
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/logos/business-insider.png"
+              alt="Business Insider logo"
+            />
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/logos/the-new-york-times.png"
+              alt="The New York Times logo"
+            />
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/logos/forbes.png"
+              alt="Forbes logo"
+            />
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/logos/usa-today.png"
+              alt="USA Today logo"
+            />
+          </div>
+        </div>
+      </section>
+      <!-- HOW IT WORKS SECTION -->
+      <section class="section-how" id="how">
+        <div class="container">
+          <span class="subheading">How it works</span>
+          <h2 class="heading-secondary">Your daily dose in 3 simple steps</h2>
+        </div>
+        <div class="container grid grid-2-cols grid-center-v">
+          <!-- STEP 01 -->
+          <div class="step-text-box">
+            <p class="step-number">01</p>
+            <h3 class="heading-tertiary">
+              Tell us what you like (and what not)
+            </h3>
+            <p class="step-description">
+              Never again waste time thinking about what to eat! Foodies AI will
+              create a 100% personalized weekly meal plan just for you. It makes
+              sure you get all the nutrients and vitamins you need, no matter
+              what diet you follow!
+            </p>
+          </div>
+
+          <div class="step-img-box">
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/app/app-screen-1.png"
+              alt="iPhone App preference selection screen"
+              class="step-img"
+            />
+          </div>
+          <!-- STEP 02 -->
+          <div class="step-img-box">
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/app/app-screen-2.png"
+              alt="iPhone app meal approving plan screen"
+              class="step-img"
+            />
+          </div>
+          <div class="step-text-box">
+            <p class="step-number">02</p>
+            <h3 class="heading-tertiary">Approve your weekly meal plan</h3>
+            <p class="step-description">
+              Once per week, approve the meal plan generated for you by Foodies
+              AI. You can change ingredients, swap entire meals, or even add
+              your own recipes.
+            </p>
+          </div>
+          <!-- STEP 03 -->
+          <div class="step-text-box">
+            <p class="step-number">03</p>
+            <h3 class="heading-tertiary">Recieve meals at convenient time</h3>
+            <p class="step-description">
+              Best chefs in town will cook your selected meal every day, and we
+              will deliver it to your door whenever works best for you. You can
+              change delivery schedule and address daily!
+            </p>
+          </div>
+          <div class="step-img-box">
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/app/app-screen-3.png"
+              alt="iPhone app delivery screen"
+              class="step-img"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- MEALS SECTION -->
+      <section class="section-meals" id="meals">
+        <div class="container center-text">
+          <span class="subheading">Meals</span>
+          <h2 class="heading-secondary">
+            Foodies AI chooses from 5,000+ recipes
+          </h2>
+        </div>
+
+        <div class="container grid grid-3-cols margin-bottom-md">
+          <div class="meal">
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/meals/meal-1.jpg"
+              alt="Japanese Gyozas"
+              class="meal-img"
+            />
+            <div class="meal-content">
+              <div class="meal-tags">
+                <span class="tag tag-vegetarian">Vegetarian</span>
+              </div>
+              <p class="meal-title">Japanese Gyozas</p>
+              <ul class="meal-attributes">
+                <li class="meal-attribute">
+                  <i
+                    class="fa-solid fa-fire-flame-curved meal-icon"
+                    name="flame-outline"
+                  ></i>
+                  <span><strong>650</strong>calories</span>
+                </li>
+                <li class="meal-attribute">
+                  <i
+                    class="fa-solid fa-utensils meal-icon"
+                    name="restaurant-outline"
+                  ></i>
+                  <span>NutriScore &reg;<strong>74</strong></span>
+                </li>
+                <li class="meal-attribute">
+                  <i class="fa-solid fa-star meal-icon" name="star-outline"></i>
+                  <span><strong>4.9</strong>rating (638)</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="meal">
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/meals/meal-2.jpg"
+              alt="Avocado Salad"
+              class="meal-img"
+            />
+            <div class="meal-content">
+              <div class="meal-tags">
+                <span class="tag tag-vegan">Vegan</span>
+                <span class="tag tag-paleo">Paleo</span>
+              </div>
+              <p class="meal-title">Avocado Salad</p>
+              <ul class="meal-attributes">
+                <li class="meal-attribute">
+                  <i
+                    class="fa-solid fa-fire-flame-curved meal-icon"
+                    name="flame-outline"
+                  ></i>
+                  <span><strong>500</strong>calories</span>
+                </li>
+                <li class="meal-attribute">
+                  <i
+                    class="fa-solid fa-utensils meal-icon"
+                    name="restaurant-outline"
+                  ></i>
+                  <span>NutriScore &reg;<strong>82</strong></span>
+                </li>
+                <li class="meal-attribute">
+                  <i class="fa-solid fa-star meal-icon" name="star-outline"></i>
+                  <span><strong>4.9</strong>rating (531)</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="diets">
+            <h3 class="heading-tertiary">Works with any diet:</h3>
+            <ul class="list">
+              <li class="list-item">
+                <i
+                  class="fa-solid fa-check list-icon"
+                  name="checkmark-outline"
+                ></i>
+                <span>Vegetarian</span>
+              </li>
+              <li class="list-item">
+                <i
+                  class="fa-solid fa-check list-icon"
+                  name="checkmark-outline"
+                ></i>
+                <span>Vegan</span>
+              </li>
+              <li class="list-item">
+                <i
+                  class="fa-solid fa-check list-icon"
+                  name="checkmark-outline"
+                ></i>
+                <span>Pescatarian</span>
+              </li>
+              <li class="list-item">
+                <i
+                  class="fa-solid fa-check list-icon"
+                  name="checkmark-outline"
+                ></i>
+                <span>Gluten-free</span>
+              </li>
+              <li class="list-item">
+                <i
+                  class="fa-solid fa-check list-icon"
+                  name="checkmark-outline"
+                ></i>
+                <span>Lactose-free</span>
+              </li>
+              <li class="list-item">
+                <i
+                  class="fa-solid fa-check list-icon"
+                  name="checkmark-outline"
+                ></i>
+                <span>Keto</span>
+              </li>
+              <li class="list-item">
+                <i
+                  class="fa-solid fa-check list-icon"
+                  name="checkmark-outline"
+                ></i>
+                <span>Paleo</span>
+              </li>
+              <li class="list-item">
+                <i
+                  class="fa-solid fa-check list-icon"
+                  name="checkmark-outline"
+                ></i>
+                <span>LOW FODMAP</span>
+              </li>
+              <li class="list-item">
+                <i
+                  class="fa-solid fa-check list-icon"
+                  name="checkmark-outline"
+                ></i>
+                <span>Kid-friendly</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="container all-recipes">
+          <a href="#" class="link">See all recipes &rarr;</a>
+        </div>
+      </section>
+      <!-- TESTIMONIALS SECTION -->
+      <section class="section-testimonials" id="testimonials">
+        <div class="testimonials-container">
+          <span class="subheading">Testimonials</span>
+          <h2 class="heading-secondary">Once you try it, you can't go back</h2>
+
+          <!-- testimonial grid -->
+          <div class="testimonials">
+            <figure class="testimonial">
+              <img
+                src="/Foodies-landing-page-HTML-CSS-only/Assets/customers/dave.jpg"
+                alt="Photo of customer Dave Bryson"
+                class="testimonial-img"
+              />
+              <blockquote class="testimonial-text">
+                Inexpensive, healthy, and delicious meals delivered to my door
+                every day. I love it! Foodies AI is a game changer.
+              </blockquote>
+              <p class="testimonial-name">&mdash; Dave Bryson</p>
+            </figure>
+            <figure class="testimonial">
+              <img
+                src="/Foodies-landing-page-HTML-CSS-only/Assets/customers/ben.jpg"
+                alt="Photo of customer Ben Hadley"
+                class="testimonial-img"
+              />
+              <blockquote class="testimonial-text">
+                I used to spend hours every week planning meals and grocery
+                shopping. Now, I just open the app and everything is done for
+                me. It's amazing!
+              </blockquote>
+              <p class="testimonial-name">&ndash; Ben Hadley</p>
+            </figure>
+            <figure class="testimonial">
+              <img
+                src="/Foodies-landing-page-HTML-CSS-only/Assets/customers/steve.jpg"
+                alt="Steve Miller"
+                class="testimonial-img"
+              />
+              <blockquote class="testimonial-text">
+                Foodies is a life saver! I can finally eat healthy without
+                spending hours in the kitchen. The meals are delicious and the
+                service is top-notch.
+              </blockquote>
+              <p class="testimonial-name">&mdash; Steve Miller</p>
+            </figure>
+            <figure class="testimonial">
+              <img
+                src="/Foodies-landing-page-HTML-CSS-only/Assets/customers/hannah.jpg"
+                alt="Photo of customer Hannah Smith"
+                class="testimonial-img"
+              />
+              <blockquote class="testimonial-text">
+                I love how Foodies AI tailors the meals to my dietary
+                preferences. I can finally enjoy food that is both healthy and
+                tasty. Highly recommend!
+              </blockquote>
+              <p class="testimonial-name">&mdash; Hannah Smith</p>
+            </figure>
+          </div>
+        </div>
+        <!-- Gallery grid -->
+        <div class="gallery">
+          <figure class="gallery-item">
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/gallery/gallery-1.jpg"
+              alt="Photo of beautifully arranged food"
+            />
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/gallery/gallery-2.jpg"
+              alt="Photo of beautifully arranged food"
+            />
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/gallery/gallery-3.jpg"
+              alt="Photo of beautifully arranged food"
+            />
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/gallery/gallery-4.jpg"
+              alt="Photo of beautifully arranged food"
+            />
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/gallery/gallery-5.jpg"
+              alt="Photo of beautifully arranged food"
+            />
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/gallery/gallery-6.jpg"
+              alt="Photo of beautifully arranged food"
+            />
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/gallery/gallery-7.jpg"
+              alt="Photo of beautifully arranged food"
+            />
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/gallery/gallery-8.jpg"
+              alt="Photo of beautifully arranged food"
+            />
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/gallery/gallery-9.jpg"
+              alt="Photo of beautifully arranged food"
+            />
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/gallery/gallery-10.jpg"
+              alt="Photo of beautifully arranged food"
+            />
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/gallery/gallery-11.jpg"
+              alt="Photo of beautifully arranged food"
+            />
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/gallery/gallery-12.jpg"
+              alt="Photo of beautifully arranged food"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- MEAL PRICING SECTION -->
+      <section class="section-pricing" id="pricing">
+        <div class="container">
+          <span class="subheading">Pricing</span>
+          <h2 class="heading-secondary">Eating without breaking the bank</h2>
+        </div>
+
+        <div class="container grid grid-2-cols margin-bottom-md">
+          <div class="pricing-plan pricing-plan-starter">
+            <header class="plan-header">
+              <p class="plan-name">Starter</p>
+              <p class="plan-price"><span>$</span>399</p>
+              <p class="plan-text">per month. That's just $13 per meal!</p>
+            </header>
+            <ul class="list">
+              <li class="list-item">
+                <i
+                  class="fa-solid fa-check list-icon"
+                  name="checkmark-outline"
+                ></i>
+                <span>1 meal per day</span>
+              </li>
+              <li class="list-item">
+                <i
+                  class="fa-solid fa-check list-icon"
+                  name="checkmark-outline"
+                ></i>
+                <span>Order from 11am to 9pm</span>
+              </li>
+              <li class="list-item">
+                <i
+                  class="fa-solid fa-check list-icon"
+                  name="checkmark-outline"
+                ></i>
+                <span>Free delivery</span>
+              </li>
+              <li class="list-item">
+                <i class="fa-solid fa-xmark list-icon" name="close-outline"></i>
+              </li>
+            </ul>
+
+            <div class="plan-sing-up">
+              <a href="#" class="btn btn-full">Start eating well</a>
+            </div>
+          </div>
+
+          <div class="pricing-plan pricing-plan-complete">
+            <header class="plan-header">
+              <p class="plan-name">Complete</p>
+              <p class="plan-price"><span>$</span>649</p>
+              <p class="plan-text">per month. That's just $11 per meal!</p>
+            </header>
+            <ul class="list">
+              <li class="list-item">
+                <i
+                  class="fa-solid fa-check list-icon"
+                  name="checkmark-outline"
+                ></i>
+                <span> <strong>2 meals</strong> per day</span>
+              </li>
+              <li class="list-item">
+                <i
+                  class="fa-solid fa-check list-icon"
+                  name="checkmark-outline"
+                ></i>
+                <span>Order <strong>24/7</strong></span>
+              </li>
+              <li class="list-item">
+                <i
+                  class="fa-solid fa-check list-icon"
+                  name="checkmark-outline"
+                ></i>
+                <span>Free delivery</span>
+              </li>
+              <li class="list-item">
+                <i
+                  class="fa-solid fa-check list-icon"
+                  name="checkmark-outline"
+                ></i>
+                <span>Free access to the latest recipes</span>
+              </li>
+            </ul>
+            <div class="plan-sing-up">
+              <a href="#" class="btn btn-full">Start eating well</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="container grid">
+          <aside class="plan-details">
+            Prices include all applicable taxes. You can cancel at any time.
+            Both plans include the following:
+          </aside>
+        </div>
+
+        <div class="container grid grid-4-cols">
+          <div class="feature">
+            <div class="feature-icon-container">
+              <i
+                class="fa-solid fa-infinity feature-icon"
+                name="infinite-outline"
+              ></i>
+            </div>
+            <p class="feature-title">Never Cook again!</p>
+            <p class="feature-text">
+              Our subscription cover 365 days per year, even including major
+              holidays.
+            </p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon-container">
+              <i class="fa-solid fa-apple-whole feature-icon"></i>
+            </div>
+            <p class="feature-title">Local and Organic</p>
+            <p class="feature-text">
+              Our cooks only use local, fresh, and organic products to prepare
+              your meals.
+            </p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon-container">
+              <i class="fa-solid fa-leaf feature-icon"></i>
+            </div>
+            <p class="feature-title">No waste</p>
+            <p class="feature-text">
+              All our partners only use reusable containers to package all your
+              meals.
+            </p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon-container">
+              <i class="fa-solid fa-pause feature-icon"></i>
+            </div>
+            <p class="feature-title">Pause anytime</p>
+            <p class="feature-text">
+              Going on vacation? Just pause your subscription, and we refund
+              unused days.
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- CTA SECTION -->
+      <section class="section-cta" id="cta">
+        <div class="container">
+          <div class="cta">
+            <div class="cta-text-box">
+              <h2 class="heading-secondary">Get your first meal for free!</h2>
+              <p class="cta-text">
+                Healthy, tasty and hassle-free meals are waiting fo you. Start
+                eating well today. You can cancel or pause anytime. And the
+                first meal is on us!
+              </p>
+
+              <!-- FORM -->
+              <form action="#" class="cta-form" name="sign-up" netlify>
+                <div>
+                  <label for="full-name">Full Name</label>
+                  <input
+                    type="text"
+                    id="full-name"
+                    name="full-name"
+                    required
+                    placeholder="John Smith"
+                  />
+                </div>
+                <div>
+                  <label for="email">Email Address</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    placeholder="me@example.com"
+                  />
+                </div>
+                <div>
+                  <label for="select-where">Where did you hear from us?</label>
+                  <select name="select-where" id="select-where" required>
+                    <option value="" disabled selected hidden>
+                      Select an option
+                    </option>
+                    <option value="social-media">Social Media</option>
+                    <option value="friend">Friend</option>
+                    <option value="search-engine">Search Engine</option>
+                    <option value="news-article">News Article</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+
+                <button class="btn btn-form">Sign up now</button>
+              </form>
+            </div>
+
+            <div
+              class="cta-img-box"
+              role="img"
+              aria-label="Woman enjoying food"
+            ></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+      <div class="container grid grid-footer">
+        <div class="logo-col">
+          <a href="#" class="footer-logo">
+            <img
+              src="/Foodies-landing-page-HTML-CSS-only/Assets/Foodies Logo.svg"
+              alt="Foodies Logo"
+              class="logo"
+            />
+          </a>
+
+          <ul class="social-links">
+            <li>
+              <a href="#" class="footer-link">
+                <i class="fa-brands fa-instagram social-icon"></i>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="footer-link">
+                <i class="fa-brands fa-facebook social-icon"></i>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="footer-link">
+                <i class="fa-brands fa-x-twitter social-icon"></i>
+              </a>
+            </li>
+          </ul>
+
+          <p class="copyright">
+            Copyright &copy; <span class="year">2025</span> by Foodies, Inc. All
+            rights reserved to me.
+          </p>
+        </div>
+
+        <div class="address-col">
+          <p class="footer-heading">Contact us</p>
+          <address class="contacts">
+            <p class="address">
+              1234 Foodies Lane, Suite 100<br />
+              Food City, FC 12345
+            </p>
+            <p>
+              <a class="footer-link" href="tel:+234-8131847793"
+                >+234-8131847793</a
+              ><br />
+              <a class="footer-link" href="mailto:hello@foodies.com"
+                >hello@foodies.com</a
+              >
+            </p>
+          </address>
+        </div>
+
+        <nav class="nav-col">
+          <p class="footer-heading">Account</p>
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="#">Create account</a></li>
+            <li><a class="footer-link" href="#">Sign in</a></li>
+            <li><a class="footer-link" href="#">iOS app</a></li>
+            <li><a class="footer-link" href="#">Android app</a></li>
+          </ul>
+        </nav>
+
+        <nav class="nav-col">
+          <p class="footer-heading">Company</p>
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="#">About Foodies</a></li>
+            <li><a class="footer-link" href="#">For Business</a></li>
+            <li><a class="footer-link" href="#">Cooking partners</a></li>
+            <li><a class="footer-link" href="#">Careers</a></li>
+          </ul>
+        </nav>
+
+        <nav class="nav-col">
+          <p class="footer-heading">Resources</p>
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="#">Recipe directory </a></li>
+            <li><a class="footer-link" href="#">Help center</a></li>
+            <li><a class="footer-link" href="#">Privacy & terms</a></li>
+          </ul>
+        </nav>
+      </div>
+      </div>
+    </footer>
+  </body>
+</html>

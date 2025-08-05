@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    /* 10px / 16px = 0.625 = 62.5% */
+    font-size: 62.5%;
+    overflow-x: hidden; /*Prevents horizontal scroll */
+    scroll-behavior: smooth;
+}
+ 
+:root {
+    --main-gradient-color-green: linear-gradient(45deg, #99b5b5, #b3d4c8);
+    --main-color-gray-green: rgb(230, 241, 237);
+    --accent-color-green: #006f46;
+    --accent-hover-color-green: rgb(0, 44, 28);
+    --accent2-color-green: rgb(10, 201, 43);
+    --accent3-color-yellow: rgb(252, 217, 23);
+    --grey-color-gray-green: rgb(115, 126, 122);
+    --grey-color-dark-green: rgb(0, 11, 7);
+    --tint-dark-color-green: #1A7D59;
+    --tint-light-color-green: #99C5B5;
+
+    /* OPACITY COLORS */
+    --accent-opacity-color-green: rgba(0, 111, 70, 0.5);
+
+    /* RESPONSIVE TYPOGRAPHY */
+    --h1-font-size: clamp(3.2rem, 2.5rem + 3vw, 4.8rem);
+    --h2-font-size: clamp(2.4rem, 1.8rem + 2vw, 3.2rem);
+    --h3-font-size: clamp(1.8rem, 1.4rem + 1vw, 2.4rem);
+    --p-font-size: clamp(1.6rem, 1.2rem + 0.5vw, 2rem);
+    --small-font-size: clamp(1.4rem, 1rem + 0.5vw, 1.6rem);
+    --bigger-font-size: clamp(4rem, 3rem + 2vw, 5.6rem);
+}
+
+body {
+    font-family: "Rubik", sans-serif;
+    line-height: 1;
+    font-weight: 400;
+    background-color: var(--main-color-gray-green);
+    color: var(--grey-color-dark-green);
+    overflow-x: hidden; /* Prevents horizontal scroll */
+}
+
+/**************************/
+/* GENERAL REUSABLE COMPONENTS */
+/**************************/
+
+.container {
+    /* 1140 */
+    max-width: 120rem;
+    padding: 0 3.2rem;
+    margin: 0 auto;
+}
+
+.grid {
+    display: grid;
+    column-gap: 6.4rem;
+    row-gap: 9.6rem;
+    /* margin-bottom: 9.6rem; */
+}
+/* .grid:last-child {
+    margin-bottom: 0;
+} */
+
+.grid:not(:last-child) {
+    margin-bottom: 9.6rem;
+}
+
+.grid-2-cols {
+    grid-template-columns: repeat(2, 1fr);
+}
+.grid-3-cols{
+    grid-template-columns: repeat(3, 1fr);
+}
+.grid-4-cols {
+    grid-template-columns: repeat(4, 1fr);
+}
+/* .grid-5-cols {
+  grid-template-columns: repeat(5, 1fr);
+} */
+.grid-center-v {
+    align-items: center;
+}
+
+.heading-primary,
+.heading-secondary,
+.heading-tertiary {
+    font-weight: 700;
+    color: var(--grey-color-dark-green);
+    letter-spacing: -0.5px;
+}
+.heading-primary {
+    font-size: var(--h1-font-size);
+    line-height: 1.05;
+    margin-bottom: 3.2rem;
+}
+.heading-secondary {
+    font-size: var(--h2-font-size);
+    line-height: 1.2;
+    margin-bottom: 9.6rem;
+}
+.heading-tertiary {
+    font-size: var(--h3-font-size);
+    line-height: 1.2;
+    margin-bottom: 3.2rem;
+}
+.subheading {
+    display: block;
+    font-size: var(--small-font-size);
+    font-weight: 500;
+    color: var(--accent2-color-green);
+    text-transform: uppercase;
+    margin-bottom: 1.6rem;
+    letter-spacing: 0.75px;
+}
+
+.btn,
+.btn:link,
+.btn:visited {
+    display: inline-block;
+    text-decoration: none;
+    font-size: var(--p-font-size);
+    font-weight: 600;
+    padding: 1.6rem 3.2rem;
+    border-radius: 9px;
+    /* Only necessary for .btn */
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    /* Put transition on original state */
+    /* transition: background-color 0.5s ease-in-out; */
+    transition: all 0.5s ease-in-out;
+}
+.btn-full:link,
+.btn-full:visited {
+    background-color: var(--accent-color-green);
+    color: var(--main-color-gray-green);
+}
+.btn-full:hover,
+.btn-full:active {
+    background-color: var(--accent-hover-color-green);
+}
+.btn-outline:link,
+.btn-outline:visited {
+    background-color: var(--main-color-gray-green);
+    color: var(--grey-color-dark-green);
+}
+.btn-outline:hover,
+.btn-outline:active {
+    background: none;
+    /* border: 3px solid var(--main-color-gray-green); */
+    /* Trick to add border inside */
+    box-shadow: inset 0 0 0 3px var(--main-color-gray-green);
+}
+
+.btn-form {
+    background-color: var(--grey-color-dark-green);
+    color: var(--main-color-gray-green);
+    align-self: end;
+    padding: 1.2rem;
+}
+.btn-form:hover {
+    background-color: var(--accent-color-green);
+}
+
+.link:link,
+.link:visited {
+    display: inline-block;
+    color: var(--accent-color-green);
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 2px;
+    transition: all 0.5s ease-in-out;
+}
+.link:hover,
+.link:active {
+    color: var(--tint-dark-color-green);
+    border-bottom: 1px solid transparent;
+}
+
+.list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+.list-item {
+    font-size: var(--p-font-size);
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+    line-height: 1.2;
+}
+
+.list-icon{
+    width: 3rem;
+    height: 3rem;
+    color: var(--accent-color-green);
+}
+
+*:focus {
+    /* outline:4px dotted var(---tint-light-color-green);
+    outline-offset: 8px; */
+    box-shadow: 0 0 0 0.8rem var(--tint-light-color-green);
+}
+
+/* HELPER SETTINGS CLASSES */
+.margin-right-sm {
+    margin-right: 1.6rem !important;
+}
+.margin-bottom-md {
+    margin-bottom: 4.8rem !important;
+}
+
+.center-text {
+    text-align: center;
+}
+
+strong {
+    font-weight: 500;
+}
