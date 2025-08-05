@@ -163,7 +163,7 @@ body {
     padding: 1.2rem;
 }
 .btn-form:hover {
-    background-color: var(--accent-color-green);
+    background-color: var(--accent-hover-color-green);
 }
 
 .link:link,
